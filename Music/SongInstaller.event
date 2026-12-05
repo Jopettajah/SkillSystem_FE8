@@ -13,3 +13,29 @@ SongTable(0xA,JustOneChanceFin,MapMusicGroup)
 SongTable(0xB,BattleOverture000,MapMusicGroup)
 #include "event/BattleOverture000.event"
 
+SongTable(0x1B,main_hero_time_to_come_0,BattleMusicGroup)
+#include "event/main-hero-time-to-come-0.event"
+
+SongTable(0x1C,ClashWithImperialPrincess0,BattleMusicGroup)
+#include "event/ClashWithImperialPrincess0.event"
+
+//Boss music table 
+PUSH
+    ORG 0x72908
+    POIN BossMusicTable
+POP
+
+#define SetCustomBossMusic(UnitID,MusicID) "WORD UnitID MusicID"
+#define BossMusicListTerminator "WORD 0xFFFFFFFF 0xFFFFFFFF"
+
+ALIGN 4
+//MESSAGE Boss Music Table begins at CURRENTOFFSET
+BossMusicTable:
+
+SetCustomBossMusic(ThiefBoss,0x1B)
+SetCustomBossMusic(John,0x1B)
+SetCustomBossMusic(Johnson,0x1B)
+SetCustomBossMusic(MainBoss,0x1C)
+
+BossMusicListTerminator
+

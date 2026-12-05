@@ -9,6 +9,8 @@
 #define Idalia 0x8
 #define Evander 0x9
 #define Ruben 0xA
+#define DemoL 0xB
+#define DemoR 0xC
 
 #define ThiefBoss 0x7c
 #define MainBoss 0x7d
@@ -24,6 +26,8 @@
 #define MasterKnight Entombed
 #define Berserker_F Revenant
 #define MageArmor Bonewalker
+#define DemoL_class Bonewalker_Bow
+#define DemoR_class Wight
 
 //AI
 #define DelayedChargeAI [0x07, 0x12, 0x04]
@@ -38,4 +42,5 @@
 #define WepStatboostEntry(HpBoost, PowBoost, SklBoost, SpdBoost, DefBoost, ResBoost, LukBoost, MoveBoost, ConBoost, MagBoost) "BYTE HpBoost PowBoost SklBoost SpdBoost DefBoost ResBoost LukBoost MoveBoost ConBoost MagBoost 0 0"
 
 GigaBallistaStatboost:
-WepStatboostEntry(0,0,0,0,0,0,0,-1,0,0)
+WepStatboostEntry(0,0,0,0,0,0,0,(-1),0,0)
+//WepStatboostEntry((-1),(-1),(-1),(-1),(-1),(-1),(-1),(1),(-1),(-1))

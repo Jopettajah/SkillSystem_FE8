@@ -122,3 +122,66 @@ FILL (256*2)
 #define SetPromoBranch(baseClass,class1,class2) "PUSH; ORG (NewPromoBranchTable+(baseClass*2)); BYTE class1 class2; POP"
 
 SetPromoBranch(Prince,MasterKnight,0x0)
+
+ALIGN 4
+KnightsCrestClassList:
+BYTE Prince
+BYTE 0 0
+
+#define SupportDataCharacters(char1,char2,char3,char4,char5) "BYTE char1 char2 char3 char4 char5 0 0"
+#define SupportDataInitialValues(value1,value2,value3,value4,value5) "BYTE value1 value2 value3 value4 value5 0 0"
+#define SupportDataGrowths(growth1,growth2,growth3,growth4,growth5) "BYTE growth1 growth2 growth3 growth4 growth5 0 0"
+#define SupportCountAmount(supportCount) "BYTE supportCount 0 0"
+#define CSupportLevel 81
+#define BSupportLevel 161
+#define ASupportLevel 241
+
+ALIGN 4
+MatchaSupportPointer:
+SupportDataCharacters(Cayenne,0,0,0,0) 
+SupportDataInitialValues(CSupportLevel,0,0,0,0)
+SupportDataGrowths(1,0,0,0,0)
+SupportCountAmount(1)
+
+ALIGN 4
+CayenneSupportPointer:
+SupportDataCharacters(Matcha,0,0,0,0) 
+SupportDataInitialValues(CSupportLevel,0,0,0,0)
+SupportDataGrowths(1,0,0,0,0)
+SupportCountAmount(1)
+
+ALIGN 4
+DummySupportPointer:
+SupportDataCharacters(0,0,0,0,0) 
+SupportDataInitialValues(0,0,0,0,0)
+SupportDataGrowths(0,0,0,0,0)
+SupportCountAmount(0)
+
+
+#define StandingMapSpriteTable 0x8af880
+#define MovingMapSpriteTable 0x9a2e00
+
+#define StandingMapSprite(aId, size, gfxPointer) "PUSH; ORG StandingMapSpriteTable + (aId * 8); SHORT 0 size; POIN gfxPointer; POP"
+#define MovingMapSprite(aId, apPointer, gfxPointer) "PUSH; ORG MovingMapSpriteTable + ((aId - 1) * 8); POIN gfxPointer apPointer; POP"
+
+#define MapSprite16x16 0
+#define MapSprite16x32 1
+#define MapSprite32x32 2
+
+#define NonMountedAP 0x1C3D7C
+#define MountedAP 0x1CA124
+
+StandingMapSprite(0x43, 1, FWarriorStand)
+StandingMapSprite(0x44, 1, MKStand)
+StandingMapSprite(0x45, 0, MKnightStand)
+StandingMapSprite(0x46, 1, DemoLStand)
+StandingMapSprite(0x47, 1, DemoRStand)
+StandingMapSprite(0x27, 0, FDruidStand)
+
+MovingMapSprite(DemoL_class, NonMountedAP, DemoLMove)
+MovingMapSprite(DemoR_class, NonMountedAP, DemoRMove)
+MovingMapSprite(Berserker_F, NonMountedAP, FWarriorWalk)
+MovingMapSprite(MageArmor, NonMountedAP, MKnightWalk)
+MovingMapSprite(MasterKnight, MountedAP, MKWalk)
+MovingMapSprite(0x30, NonMountedAP, FDruidWalk)
+

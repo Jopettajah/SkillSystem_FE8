@@ -35,7 +35,6 @@ BYTE 00 00
 ALIGN 4
 
 ThiefSkillList:
-BYTE 1 StealID
 BYTE 00 00
 ALIGN 4
 
@@ -56,8 +55,6 @@ BYTE 00 00
 ALIGN 4
 
 AssassinSkillList:
-BYTE 255 StealID
-BYTE 1 LethalityID
 BYTE 00 00
 ALIGN 4
 
@@ -115,8 +112,6 @@ BYTE 00 00
 ALIGN 4
 
 RogueSkillList:
-BYTE 255 StealID
-BYTE 1 LocktouchID
 BYTE 00 00
 ALIGN 4
 

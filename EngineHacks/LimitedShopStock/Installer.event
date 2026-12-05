@@ -29,6 +29,8 @@ StockEntry(BraveBow, 1)
 StockEntry(Bolting, 1)
 StockEntry(Rescue, 1)
 StockEntry(Berserk, 1)
+StockEntry(Eclipse, 1)
+StockEntry(Shine, 1)
 StockListEnd //TERMINATOR
 
 SetChapterShopStock(0, Ch2ShopStock)

@@ -1,0 +1,47 @@
+ALIGN 4
+DemoLStand:
+#incbin "dmp/DemolisherL-stand.dmp"
+
+ALIGN 4
+DemoRStand:
+#incbin "dmp/DemolisherR-stand.dmp"
+
+ALIGN 4
+DemoLMove:
+#incbin "dmp/DemolisherL-walk.dmp"
+
+ALIGN 4
+DemoRMove:
+#incbin "dmp/DemolisherR-walk.dmp"
+
+ALIGN 4
+MKStand:
+#incbin "dmp/Gold Knight (U) Lance {Hypergammaspaces}-stand.dmp"
+
+ALIGN 4
+MKWalk:
+#incbin "dmp/Gold Knight (U) Lance {Hypergammaspaces}-walk.dmp"
+
+ALIGN 4
+MKnightStand:
+#incbin "dmp/Knight (U) FE10-Style Magic {flasuban}-stand.dmp"
+
+ALIGN 4
+MKnightWalk:
+#incbin "dmp/Knight (U) FE10-Style Magic {flasuban}-walk.dmp"
+
+ALIGN 4
+FWarriorStand:
+#incbin "dmp/Warrior (F) Axe {Pushwall, FEGirls}-stand.dmp"
+
+ALIGN 4
+FWarriorWalk:
+#incbin "dmp/Warrior (F) Axe {Pushwall, FEGirls}-walk.dmp"
+
+ALIGN 4
+FDruidWalk:
+#incbin "dmp/Druid (F) {IS}-walk.dmp"
+
+ALIGN 4
+FDruidStand:
+#incbin "dmp/Druid (F) {IS}-stand.dmp"

@@ -20,6 +20,9 @@ ALIGN 4
 BtlLoopList:
 POIN BC_DefRes BC_Power BC_ASpd BC_Hit BC_Avo BC_Crit SuperLuck CritUpSkill BC_Dodge BC_Support BC_WRank BC_Status //these are the existing battle calculation routines
 POIN InitializePreBattleLoop
+
+POIN RangeGuard
+/*
 POIN Lull //This is effectively a stat modifier routine, so it has to go first
 POIN FaireCheck HolyAura
 POIN BreakerCheck MageSlayer
@@ -49,7 +52,7 @@ POIN LethalitySkill
 #else
 POIN LethalitySkill NonGBALethalitySkill 
 #endif
-
+*/
 #ifdef MODULAR_PRE_BATTLE_SKILLS
 	POIN ModularPreBattleSkill 
 #endif // MODULAR_PRE_BATTLE_SKILLS

@@ -2,6 +2,8 @@
 //To disable a skill, define it as 255.
 //Skills are categorized broadly by where their effect is applied, in no particular order within each category.
 
+#define RangeGuardID 149
+
 //AI Skills
 
 //Provoke: Enemies are more likely to target this unit.
@@ -21,7 +23,7 @@
 
 //Anathema: -10 Avoid/Dodge to all enemies within 3 tiles.
 //Author Unknown (Initial Commit)
-#define AnathemaID 149
+#define AnathemaID 255
 
 //Blood Tide: Atk and Hit +5 to adjacent allies.
 //By Sme

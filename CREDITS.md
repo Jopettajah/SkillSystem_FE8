@@ -57,3 +57,8 @@ adding yourself!
 - Tequila: CHAI fix
 - ReversCard: Scarlet Rain (enemy phase bgm)
 - Dragz: remove shop music
+- 7743: contine map bgm to battle, battle anims speedup
+- Hypergammaspaces: Master Knight map sprites
+- flasuban: magic knight map sprites
+- pushwall: Warrior_F map sprites
+- FEGirls: Warrior_F map sprites

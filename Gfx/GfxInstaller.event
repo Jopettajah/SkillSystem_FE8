@@ -1,2 +1,3 @@
 #include "Portrait/MugInstaller.event"
 #include "BattleAnim/AnimsDefinitions.event"
+#include "MapSprite/MapSpriteInstaller.event"

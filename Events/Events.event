@@ -17,6 +17,7 @@ TurnBasedEvents:
 	TurnEventPlayer(0,CounterInc,0,255)
 	TurnEventPlayer(0,CounterEvent,0,255)
 	TurnEventPlayer(0,InitialTurns,1)
+	TurnEventPlayer(20,ThiefSpawn,5)
 	END_MAIN
 
 ALIGN 32
@@ -33,6 +34,7 @@ MiscBasedEvents:
 	AREA 20 ThiefSpawn [28,8] [34,15]
 	//AFEV 23 CannonFire 11
 	AREA 11 DummyEvent [17,1] [17,1]
+	DefeatBoss(EndingScene)
 	END_MAIN
 
 LocationBasedEvents:
@@ -69,11 +71,16 @@ Units1:
 	UNIT Brokkr General Harris Level(1,Ally,False) [17, 3] 0x0 0x0 0x0 0x0 [IronSword,IronLance,IronAxe] NoAI
 	UNIT Idalia Berserker_F Harris Level(1,Ally,False) [16, 3] 0x0 0x0 0x0 0x0 [IronAxe, IronBow] NoAI
 	UNIT Evander Prince Harris Level(8,Ally,False) [15, 3] 0x0 0x0 0x0 0x0 [IronSword,KnightCrest] NoAI
-	UNIT Ruben Bishop Harris Level(1,Ally,True) [14, 3] 0x0 0x0 0x0 0x0 [Lightning, Heal] NoAI
+	UNIT Ruben Bishop Harris Level(1,Ally,False) [14, 3] 0x0 0x0 0x0 0x0 [Lightning, Heal] NoAI
+	UNIT
+	
+	DemoGroup:
+	UNIT DemoL DemoL_class Harris Level(1,NPC,False) [16, 1] 0x0 0x0 0x0 0x0 [0x0] NoAI
+	UNIT DemoR DemoR_class Harris Level(1,NPC,False) [17, 1] 0x0 0x0 0x0 0x0 [0x0] NoAI
 	UNIT
 
 EnemyUnits:
-	UNIT MainBoss MasterKnight MainBoss Level(5,Enemy,False) [17,17] 0x0 0x0 0x0 0x0 [SilverSword,Spear,Tomahawk,Fimbulvetr] PursueWithoutHeedAI
+	UNIT MainBoss MasterKnight Saar Level(5,Enemy,False) [17,17] 0x0 0x0 0x0 0x0 [SilverSword,Spear,Fimbulvetr,DelphiShield] PursueWithoutHeedAI
 	UNIT EnemyElite Valkyrie MainBoss Level(3,Enemy,True) [16,17] 0x0 0x0 0x0 0x0 [Divine,Restore] PursueWithoutHeedAI
 	UNIT EnemyElite GreatKnight MainBoss Level(1,Enemy,True) [15,17] 0x0 0x0 0x0 0x0 [SilverAxe] PursueWithoutHeedAI
 	UNIT EnemyElite Paladin MainBoss Level(1,Enemy,True) [14,17] 0x0 0x0 0x0 0x0 [SilverSword] PursueWithoutHeedAI
@@ -85,11 +92,11 @@ EnemyUnits:
 	UNIT EnemyMain Archer MainBoss Level(12,Enemy,True) [17,16] 0x0 0x0 0x0 0x0 [SteelBow] PursueWithoutHeedAI
 	UNIT EnemyMain Archer MainBoss Level(12,Enemy,True) [16,16] 0x0 0x0 0x0 0x0 [SteelBow] PursueWithoutHeedAI
 	UNIT EnemyMain Mercenary MainBoss Level(12,Enemy,True) [15,16] 0x0 0x0 0x0 0x0 [SteelSword] PursueWithoutHeedAI
-	UNIT EnemyMain Soldier MainBoss Level(12,Enemy,True) [14,16] 0x0 0x0 0x0 0x0 [SteelLance] PursueWithoutHeedAI //AttackWallAI
-	UNIT Wallbreaker1 Fighter MainBoss Level(12,Enemy,True) [13,16] 0x0 0x0 0x0 0x0 [SteelAxe] AttackWallAI
+	UNIT EnemyMain Soldier Bazba Level(12,Enemy,True) [14,16] 0x0 0x0 0x0 0x0 [SteelLance] PursueWithoutHeedAI //AttackWallAI
+	UNIT Wallbreaker1 Fighter Bone Level(12,Enemy,True) [13,16] 0x0 0x0 0x0 0x0 [SteelAxe] AttackWallAI
 	UNIT EnemyMain Mercenary MainBoss Level(12,Enemy,True) [18,16] 0x0 0x0 0x0 0x0 [SteelSword] PursueWithoutHeedAI
-	UNIT EnemyMain Soldier MainBoss Level(12,Enemy,True) [19,16] 0x0 0x0 0x0 0x0 [SteelLance] PursueWithoutHeedAI //AttackWallAI
-	UNIT Wallbreaker2 Fighter MainBoss Level(12,Enemy,True) [20,16] 0x0 0x0 0x0 0x0 [SteelAxe] AttackWallAI
+	UNIT EnemyMain Soldier Bazba Level(12,Enemy,True) [19,16] 0x0 0x0 0x0 0x0 [SteelLance] PursueWithoutHeedAI //AttackWallAI
+	UNIT Wallbreaker2 Fighter Bone Level(12,Enemy,True) [20,16] 0x0 0x0 0x0 0x0 [SteelAxe] AttackWallAI
 	UNIT
 	
 JohnUnits:	
@@ -101,14 +108,14 @@ JohnUnits:
 	UNIT EnemyMain Cavalier John Level(12,Enemy,True) [36,9] 0x0 0x0 0x0 0x0 [SteelLance] ChaseOnceApproachedAI
 	UNIT EnemyMain Cavalier John Level(12,Enemy,True) [29,4] 0x0 0x0 0x0 0x0 [SteelSword] PursueWithoutHeedAI
 	UNIT EnemyMain Soldier John Level(12,Enemy,True) [30,5] 0x0 0x0 0x0 0x0 [SteelLance] PursueWithoutHeedAI
-	UNIT EnemyMain PegasusKnight John Level(12,Enemy,True) [30,0] 0x0 0x0 0x0 0x0 [IronLance] AttackInRangeAI
+	UNIT EnemyMain PegasusKnight John Level(12,Enemy,True) [30,0] 0x0 0x0 0x0 0x0 [SteelLance] AttackInRangeAI
 	UNIT EnemyMain Fighter John Level(12,Enemy,True) [31,1] 0x0 0x0 0x0 0x0 [SteelAxe] ChaseOnceApproachedAI
 	UNIT EnemyMain Archer John Level(12,Enemy,True) [36,1] 0x0 0x0 0x0 0x0 [SteelBow] AttackInRangeAI
 	UNIT EnemyMain Mercenary John Level(12,Enemy,True) [34,5] 0x0 0x0 0x0 0x0 [SteelSword] AttackInRangeAI
 	UNIT
 	
 JohnsonUnits:
-	UNIT Johnson Sage Johnson Level(5,Enemy,False) [1,9] 0x0 0x0 0x0 0x0 [Thunder, Bolting] NeverMoveAI
+	UNIT Johnson Sage Johnson Level(5,Enemy,False) [1,9] 0x0 0x0 0x0 0x0 [Thunder] NeverMoveAI
 	UNIT EnemyElite Swordmaster_F Johnson Level(1,Enemy,True) [2,3] 0x0 0x0 0x0 0x0 [SilverSword] DelayedChargeAI
 	UNIT EnemyMain Fighter Johnson Level(12,Enemy,True) [3,4] 0x0 0x0 0x0 0x0 [SteelAxe] DelayedChargeAI
 	UNIT EnemyMain Mercenary Johnson Level(12,Enemy,True) [7,5] 0x0 0x0 0x0 0x0 [SteelSword] PursueWithoutHeedAI
@@ -124,7 +131,7 @@ JohnsonUnits:
 	UNIT
 	
 ThiefBossUnit:
-	UNIT ThiefBoss Rogue ThiefBoss Level(5,Enemy,False) [30,14] 0x0 0x0 0x0 0x0 [SilverSword] LootingThiefAI
+	UNIT ThiefBoss Rogue ThiefBoss Level(5,Enemy,False) [30,14] 0x0 0x0 0x0 0x0 [SilverSword, 0x7A] LootingThiefAI
 	UNIT
 	
 OtherThieves:
@@ -174,6 +181,9 @@ BeginningScene:
 	SVAL 2 10000
 	SVAL 1 Evander
 	ASMC SetGoldEvent|1
+	
+	LOAD1 0x1 DemoGroup
+	ENUN
 	
 	GotoPrepScreen
 	ENDA
@@ -252,17 +262,29 @@ ThiefVillage:
 	Text(ThiefVillageText)
 	EndConvo
 	MUNO
+	CAMERA [30,14]
+	CURSOR_FLASHING [30,14]
+	STAL 90
+	REMOVE_CURSORS
+	Text(HouseBG,ThiefVillageText2)
 	NoFade
 	ENDA
 	
 ThiefSpawn:
 	ENUT 17
+	TILECHANGE 5
+	CAMERA [30,14]
+	STAL 6
 	LOAD1 0x1 ThiefBossUnit
 	ENUN
-	CAMERA ThiefBoss
-	STAL 6
+	/*CAMERA ThiefBoss
+	STAL 6*/
 	MOVE_1STEP 0 ThiefBoss 2
 	Text(ThiefText)
+	CAMERA [37,17]
+	CURSOR_FLASHING [37,17]
+	STAL 60
+	REMOVE_CURSORS
 	NoFade
 	ENDA
 
@@ -276,6 +298,8 @@ PostThief:
 	ENDA
 
 InitialTurns:
+	CUSA DemoL
+	CUSA DemoR
 	CenterTutorialTextBox
 	TUTORIALTEXTBOXSTART
 	TEXTSHOW(TurnsLeftTextOne)
@@ -382,12 +406,13 @@ CannonFire:
 	POP
 	
 EndingScene:
-	EpilogueEvents:
+
+EpilogueEvents:
 	ASMC 0x30185 //clears map tilesets?
 	EVBIT_F 0x2
 	STAL 120
-	ASMC 0xB8175 //turn counts display
-	STAL 1
+	/*ASMC 0xB8175 //turn counts display
+	STAL 1*/
 	CALL 0xA0036C //Character Endings
 	STAL 90
 	MNTS 0x0 //return to title screen

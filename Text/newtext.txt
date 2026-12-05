@@ -17,13 +17,15 @@ Harris[X]
 Matcha[X]
 
 ## MatchaDesc
-[X]
+Level-headed cavalier[N]
+in-training of aPlace[X]
 
 ## CayenneName
 Cayenne[X]
 
 ##CayenneDesc
-[X]
+Hot-headed cavalier[N]
+in-training of aPlace[X]
 
 ## HannahName
 Hannah[X]
@@ -47,6 +49,8 @@ Ingvildr[X]
 Brokkr[X]
 
 ## BrokkrDesc
+Ironclad gentleman known on the[N]
+battlefield as "The great shield of aPlace"
 [X]
 
 ## IdaliaName
@@ -96,8 +100,8 @@ I wished to[Beat][A][X]
 Violet[X]
 
 ## VioletDesc
-"Get in, get the goods, get out.[N]
- How bad could it be?"[X]
+Hired thief from the dark underbelly[N]
+of anotherPlace, just working for the cash.[X]
  
 ## VioletDeathQuote
 [MidLeft][LoadFace][0x12][0x1]
@@ -108,7 +112,12 @@ Not[Beat] fast enough[Beat][A]
 Cherice[X]
 
 ## ChericeDesc
-[X]
+The general tasked with the siege[N]
+of the city. Honor-bound.[X]
+
+## ChericeDeathQuote
+And so it all[Beat][.4][N][CloseEyes]
+crumbles to ash and dust[Beat][X]
 
 ## WyvernLordDesc
 Wyvern Lord counts as a lord,[N]
@@ -144,27 +153,94 @@ Prince[X]
 Crown prince of aPlace[N]
 Equip: Swords.[X]
 
+## DemolisherName
+Demolisher[X]
+
+## DemolisherDesc
+A hulking steel cannon, capable of[N]
+delivering a devastating payload.[X]
+
+## DemolisherDeathQuote
+[MidRight][LoadFace][0x2][0x1]
+No![.4] They managed to destroy the demolisher![.4][N]
+All hope is now lost[Beat][A][X]
+
 ## GigaBallistaName
 Giga Ballista[X]
 
+## GigaBallistaDesc
+Long-range weapon. Reduces mov by 1.[X]
+
 ## KnightsProofName
-Knight's Proof[X]
+MasterCrest[X]
 
 ## KnightsProofDesc
 Promotes Prince to[N]
-Master Knight.[X]
+a Master Knight.[X]
 
 ## DualFlashName
 Dual Flash[X]
 
+## FuelName
+Strange oil[X]
+
+## FuelDesc
+Burning oil for fueling the demolisher.[N]
+Surprisingly heavy.[X]
+
+## ArbalestersBaneName
+Range Guard[X]
+
+## ArbalestersBaneDesc
+Protects the holder from[N]
+damage from >3 tiles away.[X]
+
 ## JohnVillageText
 [MidLeft][LoadFace][CurrentPortrait]
 [MidRight][LoadVillagerYoungWomanA]
+You know, my husband is an engineer[N]
+taking care of maintaining the cannon.[AN]
+Yet the one time he should be hard[N]
+at work he's nowhere to bee seen![AN]
+[MoveMidRight]
+I'm so mad![MoveMidRight][N]
+I'll give him an earful once I find him![A]
 [X]
 
 ## JohnText
 [MidLeft][LoadFace][0x11][0x1]
 [MidRight][LoadVillagerYoungMan]
+So uh[Beat][.4] Got a favorite meal?[.4][N]
+Or maybe a book?[A]
+
+[MidLeft]
+[Beat][A]
+
+[MidRight]
+Surely you have a family at least?[N]
+You know,[.] my wife-[A]
+
+[MidLeft]
+Be quiet if you value[N]
+your life, hostage![A]
+
+[MidRight]
+Fine, I get it, I get it![N]
+You don't have to shout at me![A]
+
+[MidLeft]
+[Beat][A]
+[MidRight]
+[Beat][A]
+[MidLeft]
+[Beat][A]
+
+[MidRight]
+So-[.4]
+
+[MidLeft]
+Don't.[A]
+
 [X]
 
 ## PostJohnText
@@ -190,9 +266,26 @@ being stared at?[A][X]
 ## ThiefVillageText
 [MidLeft][LoadFace][CurrentPortrait]
 [MidRight][LoadVillagerOldWoman]
+There's some fuel for heating up[N]
+the demolisher in the storehouses.[AN]
+Unfortunately the place is[N]
+crawling with enemies now[Beat][A] 
+[X]
+
+##ThiefVillageText2
+[MidRight][LoadFace][0x12][0x1]
+[MoveMidRight]Blast! Not here either![.4][N]
+Where could it be[Beat][A]
 [X]
 
 ## ThiefText
+[MidRight][LoadFace][0x12][0x1]
+Finally found it[Beat][AN]
+Now I just got to get[N]
+the heck out of here.[AN]
+[CloseEyes]
+But why does this thing[N]
+have to be so darn heavy[Beat][A]
 [X]
 
 ## ReadyText

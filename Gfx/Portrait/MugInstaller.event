@@ -14,15 +14,15 @@ _Mug:
 setMugEntry(,,3,5,3,3)
 */
 
-/*
+
 ALIGN 4
 Harris_Mug:
-#incbin "dmp/_mug.dmp"
-#incbin "dmp/_frames.dmp"
-#incbin "dmp/_palette.dmp"
-#incbin "dmp/_minimug.dmp"
-setMugEntry(0x02, Harris_Mug, 4,5,4,3)
-*/
+#incbin "dmp/wlord_mug.dmp"
+#incbin "dmp/wlord_frames.dmp"
+#incbin "dmp/wlord_palette.dmp"
+#incbin "dmp/wlord_minimug.dmp"
+setMugEntry(0x02, Harris_Mug, 3,5,3,3)
+
 ALIGN 4
 Matcha_Mug:
 #incbin "dmp/Matcha3_mug.dmp"

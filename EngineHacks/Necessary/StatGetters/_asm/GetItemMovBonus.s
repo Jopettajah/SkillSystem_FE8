@@ -32,7 +32,7 @@ add r1,r1,r0
 lsl r1,r1,#2
 ldr r0,=ItemTable
 add r1,r1,r0
-ldr r0,[r1,#0xC]
+ldr r0,[r1, #0xC]
 cmp r0,#0
 bne RetStat
 
@@ -41,7 +41,8 @@ mov r0,#0
 b GoBack
 
 RetStat:
-ldrb r0,[r0,#0x7]
+mov r1, #0x7
+ldrsb r0,[r0,r1]
 add r5,r0
 
 GoBack:
